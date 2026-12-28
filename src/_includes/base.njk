@@ -5,23 +5,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ title }}</title>
 <meta name="description" content="{{ description }}">
-{% if noindex %}<meta name="robots" content="noindex">{% else %}<meta name="robots" content="index, follow, max-image-preview:large">
+{% set public = site.customDomain and not noindex %}{% if not public %}<meta name="robots" content="noindex">{% else %}<meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="{{ site.url }}{{ page.url }}">{% endif %}
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="{{ site.name }}">
 <meta property="og:title" content="{{ title }}">
 <meta property="og:description" content="{{ description }}">
-<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+{% if public %}<meta property="og:url" content="{{ site.url }}{{ page.url }}">
 <meta property="og:image" content="{{ site.url }}/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Fifth Third Bank credited {{ ledger.credited.cents | usd }}, then reversed {{ ledger.reversed.cents | usd }}.">
-<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:card" content="summary_large_image">{% endif %}
 <meta name="theme-color" content="#f6cfd0">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/style.css">
-{% if not noindex %}<script type="application/ld+json">{{ {
+{% if public %}<script type="application/ld+json">{{ {
   "@context": "https://schema.org",
   "@graph": [
     { "@type": "WebSite", "@id": site.url + "/#site", "name": site.name, "alternateName": "5th3rdworse.com", "url": site.url + "/" },

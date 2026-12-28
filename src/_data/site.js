@@ -1,6 +1,10 @@
 export default {
   name: "5th 3rd Worse",
   url: "https://5th3rdworse.com",
+  // false: temporary GitHub Pages hosting under /5th3rdworse.com/, hidden from
+  // search engines. Set to true once the domain is registered and its DNS points
+  // at the host: restores root links, CNAME, canonical URLs, sitemap and indexing.
+  customDomain: false,
   published: "2026-12-27",
   updated: "2026-12-27",
   contact: "", // public email for corrections; shown on /about/ when set
