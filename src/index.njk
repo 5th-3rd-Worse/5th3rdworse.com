@@ -22,7 +22,7 @@ description: "Fifth Third Bank credited a throat cancer patient $10,473.28 in di
 <p>Meanwhile the caregiver got control of the account and changed the contact information on it. The bank’s records now pointed at the person we were trying to report.</p>
 
 <h2>The transfers were not subtle</h2>
-<p>Between September 16 and November 13, the account sent the caregiver <strong>{{ ledger.sent.count }} Zelle payments totaling {{ ledger.sent.cents | usd }}</strong>. After four returned payments and four payments back from the caregiver, the loss is <strong>{{ ledger.net | usd }}</strong>.</p>
+<p>Between September 17 and November 13, the account sent the caregiver <strong>{{ ledger.sent.count }} Zelle payments totaling {{ ledger.sent.cents | usd }}</strong>. After three returned payments and four payments back from the caregiver, the loss is <strong>{{ ledger.net | usd }}</strong>.</p>
 <p>Twelve of them posted on September 21. Sixteen posted on October 5. A run of round-number payments, all to the same person, from the account of a hospitalized cancer patient. If a pattern like that doesn’t trip an alarm, what is the alarm for?</p>
 
 <h2>We reported it. Then {{ ledger.after.count }} more went through.</h2>
@@ -49,7 +49,7 @@ description: "Fifth Third Bank credited a throat cancer patient $10,473.28 in di
 
 <h2>The refund was real for 19 days</h2>
 <p>On November 27, Fifth Third posted a pile of provisional credits, with one more on November 30: {{ ledger.credited.count }} items, {{ ledger.credited.cents | usd }}. It refunded $70 in overdraft fees, too. For a moment it looked as if somebody there had read the file.</p>
-<p>On December 16 it reversed {{ ledger.reversed.days[0].count }} of those credits in a single day. The last one went on December 22. {{ ledger.reversed.count }} credits, {{ ledger.reversed.count }} reversals, the same total to the penny. My uncle is now in the red.</p>
+<p>On December 16 it reversed {{ ledger.reversed.days[0].count }} of those credits in a single day. The last one went on December 22. {{ ledger.sent.count }} fraudulent payments, {{ ledger.credited.count }} credits, {{ ledger.reversed.count }} reversals, the same total to the penny. My uncle is now in the red.</p>
 
 <h2>What we think of that</h2>
 <p>We think Fifth Third failed to accommodate a person with a phone but without a voice. We think that failure let a campaign of elder abuse carry on for weeks after the bank had been told about it. When we pushed, we heard about safety and security. What we saw was technological incompetence with a hold queue in front of it.</p>
