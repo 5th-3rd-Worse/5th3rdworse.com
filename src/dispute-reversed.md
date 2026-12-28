@@ -20,7 +20,7 @@ When a bank finds that no error occurred, or a different error than you describe
 
 In general, a bank has 10 business days from your notice to decide. It can take up to 45 days if it provisionally credits the account within those 10 business days. Some cases get longer, and a bank can require you to confirm an oral report in writing.
 
-For comparison: we first tried to reach the bank around October 8. Our first report was opened on October 20, and it took four separate cases in all. The first provisional credits posted on November 27.
+For comparison: calls to the bank on my uncle’s behalf had started by around October 8. Our first report was opened on October 20, and it took four separate cases in all. The first provisional credits posted on November 27.
 
 ## 3. Check what happens to your bills
 

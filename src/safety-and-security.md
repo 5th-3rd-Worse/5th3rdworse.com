@@ -16,7 +16,7 @@ description: "A caregiver took over a Fifth Third Bank account and changed the c
 <tr class="bad"><th scope="row">The caregiver</th><td>Change the contact information</td><td>Changed, and $550 sent about five minutes later</td></tr>
 <tr class="bad"><th scope="row">The caregiver</th><td>Receive Zelle payments after the fraud report</td><td>{{ ledger.after.count }} sent, {{ ledger.after.cents | usd }}</td></tr>
 <tr><th scope="row">My uncle</th><td>Get help without a voice</td><td>Phone menus</td></tr>
-<tr><th scope="row">His family</th><td>Report fraud and have it stopped</td><td>Try another number</td></tr>
+<tr><th scope="row">His family</th><td>Report the fraud</td><td>Refused, until the seventh or eighth call</td></tr>
 <tr class="bad"><th scope="row">His family</th><td>Set up a new, safe online banking ID, as instructed</td><td>The compromised login was switched back on</td></tr>
 <tr><th scope="row">His family, with Power of Attorney</th><td>Correct the contact information</td><td>Wait two weeks</td></tr>
 </tbody>
@@ -48,7 +48,7 @@ The two-week wait was for us.
 
 ## Honesty was the wrong answer
 
-The entire time, they told me they couldn’t and wouldn’t do anything to help me, because I was honest about not being my uncle. I believe that if I had lied and said I was him, they would have helped.
+The entire time, they told me they couldn’t and wouldn’t do anything to help me, because I was honest about not being my uncle. I wasn’t the first. The person who called for him before me was refused again and again, and only got through on the seventh or eighth try. I believe that if I had lied and said I was him, they would have helped.
 
 The rules don’t require anybody to lie. The [official interpretation of Regulation E](https://www.law.cornell.edu/cfr/text/12/appendix-Supplement_I_to_part_1005) says notice from a person acting on the customer’s behalf is valid, and its own example is a customer who is hospitalized. A bank may ask for appropriate documentation. It’s hard to see how that becomes “we can’t do anything.”
 
