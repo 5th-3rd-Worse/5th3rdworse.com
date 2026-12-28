@@ -25,6 +25,9 @@ description: "Fifth Third Bank credited a throat cancer patient $10,473.28 in di
 <p>Between September 17 and November 13, the account sent the caregiver <strong>{{ ledger.sent.count }} Zelle payments totaling {{ ledger.sent.cents | usd }}</strong>. After three returned payments and four payments back from the caregiver, the loss is <strong>{{ ledger.net | usd }}</strong>.</p>
 <p>Twelve of them posted on September 21. Sixteen posted on October 5. A run of round-number payments, all to the same person, from the account of a hospitalized cancer patient. If a pattern like that doesn’t trip an alarm, what is the alarm for?</p>
 
+<h2>His phone told him every time</h2>
+<p>The entire time the fraud was going on, my uncle was getting push notifications about every transaction. Fifth Third’s systems knew exactly what was happening, and told a man with no voice, one payment at a time.</p>
+
 <h2>We reported it. Then {{ ledger.after.count }} more went through.</h2>
 <p>A fraud report was opened with Fifth Third’s Fraud Department on October 20, 2026, at 3 p.m. Pacific. By then {{ ledger.before.cents | usd }} had gone out.</p>
 <p>Ten days later his monthly income arrived, and the payments to the same caregiver started again the same day. From October 30 to November 13, Fifth Third sent another <strong>{{ ledger.after.count }} payments worth {{ ledger.after.cents | usd }}</strong> to the same caregiver. His housing payment bounced.</p>
@@ -54,7 +57,9 @@ description: "Fifth Third Bank credited a throat cancer patient $10,473.28 in di
 <p>Fifth Third’s own support people told us to set up a new online banking ID. On the next call, we were told online access was blocked. We asked whether the block would stop us creating the new ID, and asked them to lift it so we could do what we’d been told to do.</p>
 <p>They lifted it by <strong>switching the compromised login back on</strong>, without securing it.</p>
 {% include "text-nov13.njk" %}
-<p>The cash advances, and the last $950 to the caregiver, posted on November 12 and 13.</p>
+<p>Hours before that text was sent, this is what my uncle’s phone had been showing him:</p>
+{% include "alerts-nov13.njk" %}
+<p>New Zelle number, new contact info, $550 gone, in about six minutes. That was 24 days after the fraud report. We were told that changing his contact information back would take two weeks.</p>
 
 <h2>The refund was real for 19 days</h2>
 <p>On November 27, Fifth Third posted a pile of provisional credits, with one more on November 30: {{ ledger.credited.count }} items, {{ ledger.credited.cents | usd }}. It refunded $70 in overdraft fees, too. For a moment it looked as if somebody there had read the file.</p>

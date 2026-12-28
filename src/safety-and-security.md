@@ -13,7 +13,7 @@ description: "A caregiver took over a Fifth Third Bank account and changed the c
 <table>
 <thead><tr><th scope="col">Who</th><th scope="col">What they wanted</th><th scope="col">What happened</th></tr></thead>
 <tbody>
-<tr class="bad"><th scope="row">The caregiver</th><td>Change the contact information</td><td>Changed</td></tr>
+<tr class="bad"><th scope="row">The caregiver</th><td>Change the contact information</td><td>Changed, and $550 sent about five minutes later</td></tr>
 <tr class="bad"><th scope="row">The caregiver</th><td>Receive Zelle payments after the fraud report</td><td>{{ ledger.after.count }} sent, {{ ledger.after.cents | usd }}</td></tr>
 <tr><th scope="row">My uncle</th><td>Get help without a voice</td><td>Phone menus</td></tr>
 <tr><th scope="row">His family</th><td>Report fraud and have it stopped</td><td>Try another number</td></tr>
@@ -26,7 +26,7 @@ description: "A caregiver took over a Fifth Third Bank account and changed the c
 
 ## The lock went on after the burglary
 
-The caregiver was able to compromise the account and replace the contact information on it. That matters more than it sounds. Contact details are where a bank sends its warnings, and how it decides who it’s talking to. Change them, and the bank’s own security starts working for the wrong person.
+The caregiver was able to compromise the account and replace the contact information on it. That matters more than it sounds. Contact details help a bank decide who it’s talking to. Change them, and the bank’s own security starts working for the wrong person.
 
 We obtained Power of Attorney on November 9, 20 days after the fraud report. We expected to correct the record that day. Instead Fifth Third slow-walked the verification, and its two-week freeze policy meant two more weeks before we could correct any of the compromised information.
 
@@ -35,6 +35,16 @@ The fraud didn’t wait for the paperwork. Another {{ ledger.afterPoa.count }} p
 A waiting period can be a sensible protection. It should slow down the person taking over an account. Here it slowed down the people taking it back.
 
 {{ ad("middle", site, dev) }}
+
+## Six minutes for them, two weeks for us
+
+The entire time the fraud was going on, my uncle was getting push notifications about every transaction. These arrived on November 13, 24 days after the fraud report and four days after we had Power of Attorney:
+
+{% include "alerts-nov13.njk" %}
+
+A new phone number on Zelle, new contact information and a $550 payment, in about six minutes, before sunrise. No freeze. No waiting period. Fifth Third’s systems saw each step clearly enough to send an alert about it, and not one of them stopped it.
+
+The two-week wait was for us.
 
 ## Honesty was the wrong answer
 
@@ -60,6 +70,7 @@ None of this needs exotic technology:
 - **Don’t lend into an open fraud report.** A cash advance on a disputed account should wait for a human.
 - **Treat a recent contact change as evidence.** When fraud is reported, the last known-good details deserve more trust than the newest ones.
 - **Never re-enable a compromised login.** Retire it for good and issue a new one.
+- **Hold payments after a contact change.** The freeze belongs on the money going out, not on the family fixing the record.
 - **Notice the pattern.** Sixteen payments to one person posting on one day is not how anybody pays anybody.
 - **Give one person the case.** We ended up with four separate fraud cases for one ongoing fraud. It needed somebody with a name, a direct line and the authority to act.
 - **Offer a way in that isn’t a voice call.** [Some customers don’t have a voice.](/no-voice/)
