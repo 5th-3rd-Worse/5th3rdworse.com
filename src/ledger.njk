@@ -1,0 +1,58 @@
+---
+layout: base.njk
+permalink: /ledger/
+title: "Fifth Third Bank Zelle Fraud: The Full Ledger | 5th 3rd Worse"
+heading: "The ledger"
+description: "99 Zelle payments, a fraud report in the middle, 97 provisional credits and 97 reversals. The dates and amounts from one Fifth Third Bank account."
+---
+{% from "ad.njk" import ad %}
+{% macro rows(days, sign, ledger) %}{% for d in days %}<tr><th scope="row" class="d">{{ d.date | day }}</th><td class="n">{{ d.count }}</td><td class="amts">{% for c in d.items %}{{ c | usd }}{% if not loop.last %}, {% endif %}{% endfor %}</td><td class="n">{{ sign }}{{ d.cents | usd }}</td></tr>
+{% if d.date == ledger.poaDate %}<tr class="line"><th scope="row" colspan="4">Nov 9: Power of Attorney obtained. Fifth Third starts verifying it.</th></tr>
+{% endif %}{% endfor %}{% endmacro %}
+<div class="prose">
+<p class="lede">Every Zelle payment from my uncle’s account to the caregiver, by the date Fifth Third posted it in 2026. Read down to the first red line. Then notice that the table keeps going.</p>
+</div>
+<div class="scroll" tabindex="0" role="region" aria-label="Payments to the caregiver">
+<table>
+<thead><tr><th scope="col">Posted</th><th scope="col" class="n">Payments</th><th scope="col">Amounts</th><th scope="col" class="n">Day total</th></tr></thead>
+<tbody>{{ rows(ledger.before.days, "−", ledger) }}
+<tr class="sub"><th scope="row" colspan="3">{{ ledger.before.count }} payments before the report</th><td class="n">−{{ ledger.before.cents | usd }}</td></tr>
+<tr class="line"><th scope="row" colspan="4">Oct 20, 3 p.m. Pacific: fraud reported to Fifth Third</th></tr>
+{{ rows(ledger.after.days, "−", ledger) }}
+<tr class="sub"><th scope="row" colspan="3">{{ ledger.after.count }} payments after the report</th><td class="n">−{{ ledger.after.cents | usd }}</td></tr></tbody>
+</table>
+</div>
+<div class="prose">
+<h2>What was actually lost</h2>
+</div>
+<div class="scroll" tabindex="0" role="region" aria-label="Net loss">
+<table>
+<tbody>
+<tr><th scope="row">{{ ledger.sent.count }} payments sent</th><td class="n">−{{ ledger.sent.cents | usd }}</td></tr>
+<tr><th scope="row">{{ ledger.returned.count }} payments returned</th><td class="n">+{{ ledger.returned.cents | usd }}</td></tr>
+<tr><th scope="row">{{ ledger.receivedBack.count }} payments back from the caregiver</th><td class="n">+{{ ledger.receivedBack.cents | usd }}</td></tr>
+<tr class="sub"><th scope="row">Net loss</th><td class="n">−{{ ledger.net | usd }}</td></tr>
+</tbody>
+</table>
+</div>
+<div class="prose">
+{{ ad("middle", site, dev) }}
+<h2>The credit, and the un-credit</h2>
+</div>
+<div class="scroll" tabindex="0" role="region" aria-label="Credits and reversals">
+<table>
+<thead><tr><th scope="col">Posted</th><th scope="col">What Fifth Third called it</th><th scope="col" class="n">Items</th><th scope="col" class="n">Total</th></tr></thead>
+<tbody>
+{% for d in ledger.credited.days %}<tr><th scope="row">{{ d.date | day }}</th><td>Provisional credit for disputed item</td><td class="n">{{ d.count }}</td><td class="n">+{{ d.cents | usd }}</td></tr>
+{% endfor %}{% for d in ledger.reversed.days %}<tr class="bad"><th scope="row">{{ d.date | day }}</th><td>Reversal of dispute provisional credit</td><td class="n">{{ d.count }}</td><td class="n">−{{ d.cents | usd }}</td></tr>
+{% endfor %}<tr class="sub"><th scope="row" colspan="3">What he kept</th><td class="n">{{ (ledger.credited.cents - ledger.reversed.cents) | usd }}</td></tr>
+</tbody>
+</table>
+</div>
+<div class="prose">
+<h2>The cash advances</h2>
+<p>On November 12 the account drew two $500 advances from Fifth Third and repaid $600. On November 13 it drew another $550. That is $950 net. Payments to the caregiver on those two days were $350, $50 and $550: also $950. Fifth Third then took repayments of $450 on November 27 and $527.50 on December 1.</p>
+<h2>In fairness to the bank</h2>
+<p>We’d like this page to be more careful than the process it describes. The credits, and the reversals, appear to include three $152 payments that had already been returned in September, $456 in all. Those three were not still owed. They don’t explain the other {{ ledger.reversed.count - 3 }} reversals.</p>
+<p>Names, account details, reference numbers and unrelated transactions have been left out to protect my uncle’s privacy.</p>
+</div>

@@ -1,0 +1,58 @@
+---
+layout: base.njk
+title: "Fifth Third Bank Complaint: $10,473 Fraud Credit Reversed | 5th 3rd Worse"
+heading: "Fifth Third Bank gave my uncle his money back. Then it took it away again."
+description: "Fifth Third Bank credited a throat cancer patient $10,473.28 in disputed Zelle transfers, then reversed every cent. A family's complaint, with the ledger."
+---
+{% from "ad.njk" import ad %}
+<section class="hero">
+<h1>{{ heading }}</h1>
+<div class="slip" role="img" aria-label="Credited {{ ledger.credited.cents | usd }}, reversed {{ ledger.reversed.cents | usd }}, leaving zero.">
+<p><span>Provisional credit for disputed items <small>Nov 27 and 30</small></span><b>+{{ ledger.credited.cents | usd }}</b></p>
+<p class="neg"><span>Reversal of dispute provisional credit <small>Dec 16 and 22</small></span><b>−{{ ledger.reversed.cents | usd }}</b></p>
+<p class="sum"><span>What Fifth Third’s fraud process left him</span><b>$0.00</b></p>
+</div>
+</section>
+
+<div class="prose">
+<p class="lede">My uncle had his larynx removed because of throat cancer. He has a phone. He does not have a voice. While he was in the hospital, someone he relied on as a trusted caregiver emptied his Fifth Third account over Zelle, and his bank could not work out how to help a customer who can’t say his own name into a phone menu.</p>
+
+<h2>He lost his ID, and with it any way to ask for help</h2>
+<p>During a hospital stay and a transfer between facilities, his ID was lost. Without ID he could not confer Power of Attorney, so nobody could legally act in his stead. He couldn’t call the bank himself, and the bank wouldn’t deal with the people who could.</p>
+<p>Meanwhile the caregiver got control of the account and changed the contact information on it. The bank’s records now pointed at the person we were trying to report.</p>
+
+<h2>The transfers were not subtle</h2>
+<p>Between September 16 and November 13, the account sent the caregiver <strong>{{ ledger.sent.count }} Zelle payments totaling {{ ledger.sent.cents | usd }}</strong>. After four returned payments and four payments back from the caregiver, the loss is <strong>{{ ledger.net | usd }}</strong>.</p>
+<p>Twelve of them posted on September 21. Sixteen posted on October 5. A run of round-number payments, all to the same person, from the account of a hospitalized cancer patient. If a pattern like that doesn’t trip an alarm, what is the alarm for?</p>
+
+<h2>We reported it. Then {{ ledger.after.count }} more went through.</h2>
+<p>A fraud report was opened with Fifth Third’s Fraud Department on October 20, 2026, at 3 p.m. Pacific. By then {{ ledger.before.cents | usd }} had gone out.</p>
+<p>Ten days later his monthly income arrived, and the payments to the same caregiver started again the same day. From October 30 to November 13, Fifth Third sent another <strong>{{ ledger.after.count }} payments worth {{ ledger.after.cents | usd }}</strong> to the same caregiver. His housing payment bounced.</p>
+</div>
+
+<blockquote class="can"><p>Your money would be safer in a coffee can on a street corner than in 5th 3rd bank.</p></blockquote>
+
+<aside class="pull">
+<h2>It also lent him the money to be robbed with</h2>
+<p>On November 12 and 13, more than three weeks after the fraud report and days after we had Power of Attorney, Fifth Third issued cash advances on his account. Net of a same-day repayment, they came to $950. Over the same two days, exactly $950 went to the caregiver.</p>
+<p>The bank then collected $977.50 for those advances. From him.</p>
+</aside>
+
+<div class="prose">
+{{ ad("top", site, dev) }}
+<h2>Four fraud cases, and every phone number led to another</h2>
+<p>It took <strong>four separate fraud cases</strong> to try to correct this. One caregiver, one account, one continuous run of payments, four case files.</p>
+<p>Until Power of Attorney could be secured, we lived inside Fifth Third’s phone system: a byzantine series of numbers, menus and hold queues. At the end of each one was a person with no power to help, whose instructions were to call somebody else, through another menu, and hold again.</p>
+<h2>Then we got Power of Attorney, and they slow-walked it</h2>
+<p>We had the Power of Attorney documents on November 9. That should have been the end of it. Instead Fifth Third dragged out verifying them, and my uncle was subjected to more fraud while it did. <strong>Another {{ ledger.afterPoa.count }} payments, {{ ledger.afterPoa.cents | usd }}</strong>, posted after that date.</p>
+<p>There was also <a href="/safety-and-security/">a two-week freeze</a>. The caregiver had been able to change his contact information. We had to wait two weeks to change it back.</p>
+
+<h2>The refund was real for 19 days</h2>
+<p>On November 27, Fifth Third posted a pile of provisional credits, with one more on November 30: {{ ledger.credited.count }} items, {{ ledger.credited.cents | usd }}. It refunded $70 in overdraft fees, too. For a moment it looked as if somebody there had read the file.</p>
+<p>On December 16 it reversed {{ ledger.reversed.days[0].count }} of those credits in a single day. The last one went on December 22. {{ ledger.reversed.count }} credits, {{ ledger.reversed.count }} reversals, the same total to the penny. My uncle is now in the red.</p>
+
+<h2>What we think of that</h2>
+<p>We think Fifth Third failed to accommodate a person with a phone but without a voice. We think that failure let a campaign of elder abuse carry on for weeks after the bank had been told about it. When we pushed, we heard about safety and security. What we saw was technological incompetence with a hold queue in front of it.</p>
+<p>Fifth Third could still fix this. It has the ledger. <a href="/ledger/">Now you do too.</a></p>
+{{ ad("bottom", site, dev) }}
+</div>

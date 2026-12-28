@@ -1,0 +1,9 @@
+{% macro ad(name, site, dev) %}
+{%- if site.adsense.client and site.adsense.slots[name] %}
+<aside class="ad" aria-label="Advertisement"><span>Advertisement</span>
+<ins class="adsbygoogle" style="display:block" data-ad-client="{{ site.adsense.client }}" data-ad-slot="{{ site.adsense.slots[name] }}" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script></aside>
+{%- elif dev %}
+<aside class="ad ad-empty"><span>Ad slot: {{ name }} (dev only)</span></aside>
+{%- endif %}
+{% endmacro %}

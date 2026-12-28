@@ -1,0 +1,51 @@
+---
+layout: base.njk
+permalink: /safety-and-security/
+title: "Fifth Third Bank Account Takeover and the Two-Week Freeze | 5th 3rd Worse"
+heading: "“Safety and security”"
+description: "A caregiver took over a Fifth Third Bank account and changed the contact details. With Power of Attorney in hand, the family had to wait two weeks to fix it."
+---
+{% from "ad.njk" import ad %}
+<div class="prose">
+<p class="lede">Fifth Third told us its rules were there for safety and security. Here is who those rules stopped.</p>
+</div>
+<div class="scroll" tabindex="0" role="region" aria-label="Who the rules stopped">
+<table>
+<thead><tr><th scope="col">Who</th><th scope="col">What they wanted</th><th scope="col">What happened</th></tr></thead>
+<tbody>
+<tr class="bad"><th scope="row">The caregiver</th><td>Change the contact information</td><td>Changed</td></tr>
+<tr class="bad"><th scope="row">The caregiver</th><td>Receive Zelle payments after the fraud report</td><td>{{ ledger.after.count }} sent, {{ ledger.after.cents | usd }}</td></tr>
+<tr><th scope="row">My uncle</th><td>Get help without a voice</td><td>Phone menus</td></tr>
+<tr><th scope="row">His family</th><td>Report fraud and have it stopped</td><td>Try another number</td></tr>
+<tr><th scope="row">His family, with Power of Attorney</th><td>Correct the contact information</td><td>Wait two weeks</td></tr>
+</tbody>
+</table>
+</div>
+<div class="prose">
+
+## The lock went on after the burglary
+
+The caregiver was able to compromise the account and replace the contact information on it. That matters more than it sounds. Contact details are where a bank sends its warnings, and how it decides who it’s talking to. Change them, and the bank’s own security starts working for the wrong person.
+
+We obtained Power of Attorney on November 9, 20 days after the fraud report. We expected to correct the record that day. Instead Fifth Third slow-walked the verification, and its two-week freeze policy meant two more weeks before we could correct any of the compromised information.
+
+The fraud didn’t wait for the paperwork. Another {{ ledger.afterPoa.count }} payments to the caregiver, {{ ledger.afterPoa.cents | usd }}, posted after November 9. So did [every one of the cash advances](/ledger/).
+
+A waiting period can be a sensible protection. It should slow down the person taking over an account. Here it slowed down the people taking it back.
+
+{{ ad("middle", site, dev) }}
+
+## What competent would look like
+
+None of this needs exotic technology:
+
+- **Stop paying the recipient of the reported transfers.** One blocked recipient on October 20 would have saved {{ ledger.after.cents | usd }}.
+- **Don’t lend into an open fraud report.** A cash advance on a disputed account should wait for a human.
+- **Treat a recent contact change as evidence.** When fraud is reported, the last known-good details deserve more trust than the newest ones.
+- **Notice the pattern.** Sixteen payments to one person posting on one day is not how anybody pays anybody.
+- **Give one person the case.** We ended up with four separate fraud cases for one ongoing fraud. It needed somebody with a name, a direct line and the authority to act.
+- **Offer a way in that isn’t a voice call.** [Some customers don’t have a voice.](/no-voice/)
+
+They call it safety and security. To us, everything about it smacks of technological incompetence.
+
+</div>

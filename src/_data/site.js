@@ -1,0 +1,14 @@
+export default {
+  name: "5th 3rd Worse",
+  url: "https://5th3rdworse.com",
+  published: "2026-12-27",
+  updated: "2026-12-27",
+  contact: "", // public email for corrections; shown on /about/ when set
+  // Paste your AdSense publisher ID and ad unit IDs here, then `npm run build`.
+  // Until a slot has an ID, nothing is rendered for it on the live site
+  // (`npm run dev` shows labelled placeholders). ads.txt is generated too.
+  adsense: {
+    client: "", // "ca-pub-0000000000000000"
+    slots: { top: "", middle: "", bottom: "" },
+  },
+};

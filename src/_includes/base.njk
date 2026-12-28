@@ -1,0 +1,54 @@
+{% from "ad.njk" import ad %}<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title }}</title>
+<meta name="description" content="{{ description }}">
+{% if noindex %}<meta name="robots" content="noindex">{% else %}<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">{% endif %}
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ description }}">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+<meta property="og:image" content="{{ site.url }}/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Fifth Third Bank credited {{ ledger.credited.cents | usd }}, then reversed {{ ledger.reversed.cents | usd }}.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f6cfd0">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css">
+{% if not noindex %}<script type="application/ld+json">{{ {
+  "@context": "https://schema.org",
+  "@graph": [
+    { "@type": "WebSite", "@id": site.url + "/#site", "name": site.name, "alternateName": "5th3rdworse.com", "url": site.url + "/" },
+    { "@type": "Article", "headline": heading, "description": description, "datePublished": site.published, "dateModified": site.updated,
+      "mainEntityOfPage": site.url + page.url, "image": site.url + "/assets/og.png", "isPartOf": { "@id": site.url + "/#site" },
+      "author": { "@type": "Organization", "name": site.name, "url": site.url + "/about/" },
+      "about": { "@type": "BankOrCreditUnion", "name": "Fifth Third Bank", "url": "https://www.53.com/" } }
+  ]
+} | json | safe }}</script>{% endif %}
+{% if site.adsense.client %}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ site.adsense.client }}" crossorigin="anonymous"></script>{% endif %}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="notbank">A customer’s family wrote this. It is not Fifth Third Bank’s website.</p>
+<header class="top">
+<a class="mark" href="/">5th 3rd <b>Worse</b></a>
+<nav aria-label="Main">
+{% for l in [["/ledger/","The ledger"],["/safety-and-security/","“Safety and security”"],["/no-voice/","No voice, no service"],["/fifth-third-bank-fraud-dispute-reversed/","If it happens to you"]] %}<a href="{{ l[0] }}"{% if page.url == l[0] %} aria-current="page"{% endif %}>{{ l[1] }}</a>
+{% endfor %}</nav>
+</header>
+<main id="main">
+{% if page.url != "/" %}<h1>{{ heading }}</h1>{% endif %}
+{{ content | safe }}
+</main>
+<footer>
+<p>5th3rdworse.com is an independent customer complaint site. It is not affiliated with, endorsed by or connected to Fifth Third Bank, National Association or Fifth Third Bancorp. “Fifth Third”, “5/3” and “53.com” are used only to identify the bank we are complaining about.</p>
+<p>The dates and amounts come from the account’s own transaction export. The opinions are ours. <a href="/about/">About, sources and corrections</a></p>
+</footer>
+</body>
+</html>
