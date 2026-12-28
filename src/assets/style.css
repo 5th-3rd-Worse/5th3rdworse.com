@@ -57,3 +57,7 @@ footer p{max-width:46rem;margin:0 0 .8rem}
 .can{background:none;padding:0;margin:3.5rem 0;max-width:62rem}
 .can p{font-size:clamp(2rem,5.2vw,4rem);line-height:1.05;font-stretch:78%;font-weight:800;color:var(--red);text-wrap:balance}
 .d{white-space:nowrap}
+.msg{margin:1.8rem 0}
+.msg figcaption{color:var(--soft);font-size:.95rem;margin-bottom:.5rem}
+.msg blockquote{margin:0;border-radius:1.2rem 1.2rem .2rem 1.2rem}
+.msg blockquote p+p{margin-top:1rem!important}

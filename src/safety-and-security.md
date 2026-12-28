@@ -17,6 +17,7 @@ description: "A caregiver took over a Fifth Third Bank account and changed the c
 <tr class="bad"><th scope="row">The caregiver</th><td>Receive Zelle payments after the fraud report</td><td>{{ ledger.after.count }} sent, {{ ledger.after.cents | usd }}</td></tr>
 <tr><th scope="row">My uncle</th><td>Get help without a voice</td><td>Phone menus</td></tr>
 <tr><th scope="row">His family</th><td>Report fraud and have it stopped</td><td>Try another number</td></tr>
+<tr class="bad"><th scope="row">His family</th><td>Set up a new, safe online banking ID, as instructed</td><td>The compromised login was switched back on</td></tr>
 <tr><th scope="row">His family, with Power of Attorney</th><td>Correct the contact information</td><td>Wait two weeks</td></tr>
 </tbody>
 </table>
@@ -35,6 +36,16 @@ A waiting period can be a sensible protection. It should slow down the person ta
 
 {{ ad("middle", site, dev) }}
 
+## They re-enabled the compromised login
+
+The branch told us the online account had been removed. The fraud line told us online access was blocked. Support told us to sign up for a new online banking ID. Three parts of one bank, three descriptions of the same account.
+
+So we asked the obvious question: would the block stop us from setting up the new ID? We asked them to clear the way for it. Instead they turned the old login back on, the one we had reported as compromised, and did nothing to secure it.
+
+{% include "text-nov13.njk" %}
+
+It was disabled again, and fixing it meant another trip to the branch. Now look at [what posted on November 12 and 13](/ledger/): three cash advances, and $950 to the caregiver.
+
 ## What competent would look like
 
 None of this needs exotic technology:
@@ -42,6 +53,7 @@ None of this needs exotic technology:
 - **Stop paying the recipient of the reported transfers.** One blocked recipient on October 20 would have saved {{ ledger.after.cents | usd }}.
 - **Don’t lend into an open fraud report.** A cash advance on a disputed account should wait for a human.
 - **Treat a recent contact change as evidence.** When fraud is reported, the last known-good details deserve more trust than the newest ones.
+- **Never re-enable a compromised login.** Retire it for good and issue a new one.
 - **Notice the pattern.** Sixteen payments to one person posting on one day is not how anybody pays anybody.
 - **Give one person the case.** We ended up with four separate fraud cases for one ongoing fraud. It needed somebody with a name, a direct line and the authority to act.
 - **Offer a way in that isn’t a voice call.** [Some customers don’t have a voice.](/no-voice/)

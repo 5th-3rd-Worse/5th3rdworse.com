@@ -47,6 +47,12 @@ description: "Fifth Third Bank credited a throat cancer patient $10,473.28 in di
 <p>We had the Power of Attorney documents on November 9. That should have been the end of it. Instead Fifth Third dragged out verifying them, and my uncle was subjected to more fraud while it did. <strong>Another {{ ledger.afterPoa.count }} payments, {{ ledger.afterPoa.cents | usd }}</strong>, posted after that date.</p>
 <p>There was also <a href="/safety-and-security/">a two-week freeze</a>. The caregiver had been able to change his contact information. We had to wait two weeks to change it back.</p>
 
+<h2>Then the bank unlocked the door for the thief</h2>
+<p>Fifth Third’s own support people told us to set up a new online banking ID. On the next call, we were told online access was blocked. We asked whether the block would stop us creating the new ID, and asked them to lift it so we could do what we’d been told to do.</p>
+<p>They lifted it by <strong>switching the compromised login back on</strong>, without securing it.</p>
+{% include "text-nov13.njk" %}
+<p>The cash advances, and the last $950 to the caregiver, posted on November 12 and 13.</p>
+
 <h2>The refund was real for 19 days</h2>
 <p>On November 27, Fifth Third posted a pile of provisional credits, with one more on November 30: {{ ledger.credited.count }} items, {{ ledger.credited.cents | usd }}. It refunded $70 in overdraft fees, too. For a moment it looked as if somebody there had read the file.</p>
 <p>On December 16 it reversed {{ ledger.reversed.days[0].count }} of those credits in a single day. The last one went on December 22. {{ ledger.sent.count }} fraudulent payments, {{ ledger.credited.count }} credits, {{ ledger.reversed.count }} reversals, the same total to the penny. My uncle is now in the red.</p>
