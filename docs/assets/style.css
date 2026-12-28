@@ -64,3 +64,5 @@ footer p{max-width:46rem;margin:0 0 .8rem}
 .alerts ol{list-style:none;margin:0;padding:0}
 .alerts li{background:var(--slip);border-radius:1rem;padding:.9rem 1.2rem;margin:0 0 .5rem!important}
 .alerts li b{display:block;color:var(--red)}
+.stand{font-size:clamp(1.2rem,2vw,1.45rem);line-height:1.45;max-width:46rem;margin:0 0 1.8rem}
+.slip .sum small{font-weight:400}

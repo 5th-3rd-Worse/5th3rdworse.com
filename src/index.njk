@@ -1,16 +1,18 @@
 ---
 layout: base.njk
 title: "Fifth Third Bank Complaint: $10,473 Fraud Credit Reversed | 5th 3rd Worse"
-heading: "Fifth Third Bank gave my uncle his money back. Then it took it away again."
+heading: "Fifth Third Bank let my uncle be robbed, refunded him, then took the refund back."
 description: "Fifth Third Bank credited a throat cancer patient $10,473.28 in disputed Zelle transfers, then reversed every cent. A family's complaint, with the ledger."
 ---
 {% from "ad.njk" import ad %}
 <section class="hero">
 <h1>{{ heading }}</h1>
-<div class="slip" role="img" aria-label="Credited {{ ledger.credited.cents | usd }}, reversed {{ ledger.reversed.cents | usd }}, leaving zero.">
-<p><span>Provisional credit for disputed items <small>Nov 27 and 30</small></span><b>+{{ ledger.credited.cents | usd }}</b></p>
-<p class="neg"><span>Reversal of dispute provisional credit <small>Dec 16 and 22</small></span><b>−{{ ledger.reversed.cents | usd }}</b></p>
-<p class="sum"><span>What Fifth Third’s fraud process left him</span><b>$0.00</b></p>
+<p class="stand">Its worthless fraud policies let the money keep leaving after we reported it. It failed to accommodate a disability that left him without a voice. And when it was done, he was in the hole.</p>
+<div class="slip">
+<p class="neg"><span>Taken from his account over Zelle <small>Sep 17 to Nov 13</small></span><b>−{{ ledger.sent.cents | usd }}</b></p>
+<p><span>Credited by Fifth Third <small>Nov 27 and 30</small></span><b>+{{ ledger.credited.cents | usd }}</b></p>
+<p class="neg"><span>Credit reversed by Fifth Third <small>Dec 16 and 22</small></span><b>−{{ ledger.reversed.cents | usd }}</b></p>
+<p class="sum neg"><span>What he’s out <small>After {{ (ledger.returned.cents + ledger.receivedBack.cents) | usd }} in returned payments and money sent back</small></span><b>−{{ ledger.net | usd }}</b></p>
 </div>
 </section>
 
