@@ -36,6 +36,12 @@ A waiting period can be a sensible protection. It should slow down the person ta
 
 {{ ad("middle", site, dev) }}
 
+## Honesty was the wrong answer
+
+The entire time, they told me they couldn’t and wouldn’t do anything to help me, because I was honest about not being my uncle. I believe that if I had lied and said I was him, they would have helped.
+
+I didn’t lie. But think about what that says about the security. If it stops a relative who tells the truth and would wave through one who doesn’t, it isn’t checking who you are. It’s checking whether you’re willing to lie.
+
 ## They re-enabled the compromised login
 
 The branch told us the online account had been removed. The fraud line told us online access was blocked. Support told us to sign up for a new online banking ID. Three parts of one bank, three descriptions of the same account.
