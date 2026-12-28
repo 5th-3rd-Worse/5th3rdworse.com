@@ -1,8 +1,8 @@
 ---
 layout: base.njk
 permalink: /safety-and-security/
-title: "Fifth Third Bank Account Takeover and the Two-Week Freeze | 5th 3rd Worse"
-heading: "“Safety and security”"
+title: "Fifth Third Bank Account Takeover and Two-Week Freeze"
+heading: "“Safety and security” at Fifth Third Bank"
 description: "A caregiver took over a Fifth Third Bank account and changed the contact details. With Power of Attorney in hand, the family had to wait two weeks to fix it."
 ---
 {% from "ad.njk" import ad %}

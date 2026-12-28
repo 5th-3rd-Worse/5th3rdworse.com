@@ -1,8 +1,8 @@
 ---
 layout: base.njk
 permalink: /no-voice/
-title: "Fifth Third Bank Customer Service When You Can't Speak | 5th 3rd Worse"
-heading: "No voice, no service"
+title: "Fifth Third Bank Customer Service If You Can't Speak"
+heading: "No voice, no service at Fifth Third Bank"
 description: "What happened when a Fifth Third Bank customer without a larynx needed the fraud department, and what the ADA says about phone menus and relay calls."
 ---
 {% from "ad.njk" import ad %}

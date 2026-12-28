@@ -9,7 +9,7 @@ description: "Who runs 5th3rdworse.com, where the figures come from, and what ha
 
 This is a spite website. We tried the phone numbers first.
 
-It’s run by the family of a Fifth Third Bank customer. We aren’t the bank and we aren’t affiliated with it. If you want the bank, it’s at [53.com](https://www.53.com/). Never type your banking login into a site you reached from a complaint page, including this one. We’ll never ask for it.
+It’s run by the family of a customer of Fifth Third Bank, also written 5/3 Bank or 5th 3rd Bank. We aren’t the bank and we aren’t affiliated with it. If you want the bank, it’s at [53.com](https://www.53.com/). Never type your banking login into a site you reached from a complaint page, including this one. We’ll never ask for it.
 
 ## Where the facts come from
 

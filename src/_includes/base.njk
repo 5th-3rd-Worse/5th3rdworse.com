@@ -28,18 +28,23 @@
     { "@type": "Article", "headline": heading, "description": description, "datePublished": site.published, "dateModified": site.updated,
       "mainEntityOfPage": site.url + page.url, "image": site.url + "/assets/og.png", "isPartOf": { "@id": site.url + "/#site" },
       "author": { "@type": "Organization", "name": site.name, "url": site.url + "/about/" },
-      "about": { "@type": "BankOrCreditUnion", "name": "Fifth Third Bank", "url": "https://www.53.com/" } }
+      "about": { "@type": "BankOrCreditUnion", "name": "Fifth Third Bank", "alternateName": ["5/3 Bank", "53 Bank", "5th 3rd Bank"], "url": "https://www.53.com/" } }
   ]
-} | json | safe }}</script>{% endif %}
+} | json | safe }}</script>
+{% if page.url != "/" %}<script type="application/ld+json">{{ {
+  "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": site.name, "item": site.url + "/" },
+    { "@type": "ListItem", "position": 2, "name": heading, "item": site.url + page.url }
+  ] } | json | safe }}</script>{% endif %}{% endif %}
 {% if site.adsense.client %}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ site.adsense.client }}" crossorigin="anonymous"></script>{% endif %}
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<p class="notbank">A customer’s family wrote this. It is not Fifth Third Bank’s website.</p>
+<aside class="notbank" aria-label="About this site">A customer’s family wrote this. It is not Fifth Third Bank’s website.</aside>
 <header class="top">
 <a class="mark" href="/">5th 3rd <b>Worse</b></a>
 <nav aria-label="Main">
-{% for l in [["/ledger/","The ledger"],["/safety-and-security/","“Safety and security”"],["/no-voice/","No voice, no service"],["/fifth-third-bank-fraud-dispute-reversed/","If it happens to you"]] %}<a href="{{ l[0] }}"{% if page.url == l[0] %} aria-current="page"{% endif %}>{{ l[1] }}</a>
+{% for l in [["/ledger/","The ledger"],["/safety-and-security/","“Safety and security”"],["/no-voice/","No voice, no service"],["/fifth-third-bank-fraud-dispute-reversed/","If it happens to you"],["/fifth-third-bank-complaints/","File a complaint"]] %}<a href="{{ l[0] }}"{% if page.url == l[0] %} aria-current="page"{% endif %}>{{ l[1] }}</a>
 {% endfor %}</nav>
 </header>
 <main id="main">

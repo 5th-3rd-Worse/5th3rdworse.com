@@ -1,7 +1,7 @@
 ---
 layout: base.njk
 permalink: /fifth-third-bank-fraud-dispute-reversed/
-title: "Fifth Third Bank Reversed Your Provisional Credit? What to Do"
+title: "Fifth Third Reversed Your Provisional Credit? What to Do"
 heading: "Fifth Third reversed your provisional credit. Now what?"
 description: "If Fifth Third Bank denied your fraud dispute or reversed a provisional credit, here is what to ask for, the Regulation E deadlines, and where to complain."
 ---
@@ -37,6 +37,8 @@ Banks sometimes say a transfer was authorized because the customer gave the othe
 You can report fraud for a person who can’t. The [official interpretation of Regulation E](https://www.law.cornell.edu/cfr/text/12/appendix-Supplement_I_to_part_1005) (section 1005.6, “Notice by third party”) says notice from someone acting on the customer’s behalf is valid, and gives a hospitalized customer as the example. The bank may ask for documentation that you’re acting for them. Tell the truth about who you are, say “I am giving notice on the customer’s behalf under Regulation E,” and write down the date and time. Follow up in writing.
 
 ## 6. Complain to someone who isn’t the bank
+
+For the full list and a letter you can copy, see [how to file a Fifth Third Bank complaint](/fifth-third-bank-complaints/).
 
 - **[Consumer Financial Protection Bureau](https://www.consumerfinance.gov/complaint/).** Complaints are sent to the company for a response.
 - **[HelpWithMyBank.gov](https://www.helpwithmybank.gov/).** Run by the Office of the Comptroller of the Currency, which supervises national banks.
