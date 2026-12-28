@@ -13,7 +13,7 @@ It’s run by the family of a Fifth Third Bank customer. We aren’t the bank an
 
 ## Where the facts come from
 
-Dates and amounts come from the transaction export for my uncle’s account, covering September 3 to December 22, 2026. Dates are posting dates, which can fall a day or more after a payment was made. The November 13 text message is quoted word for word. The November 13 phone alerts are transcribed from a screenshot, with a name and a phone number removed. The account of the phone calls, the changed contact information and the two-week freeze is our family’s first-hand experience.
+Dates and amounts come from the transaction export for my uncle’s account, covering September 3 to December 22, 2026. Dates are posting dates, which can fall a day or more after a payment was made. The November 13 text message is quoted word for word. The November 13 phone alerts are transcribed from a screenshot, with a name and a phone number removed. The September 23 and October 8 dates are from my uncle’s memory, and October 8 is approximate. The account of the phone calls, the changed contact information and the two-week freeze is our family’s first-hand experience.
 
 When we say what we think of all this, that’s opinion, and we’re entitled to it.
 

@@ -50,6 +50,8 @@ The two-week wait was for us.
 
 The entire time, they told me they couldn’t and wouldn’t do anything to help me, because I was honest about not being my uncle. I believe that if I had lied and said I was him, they would have helped.
 
+The rules don’t require anybody to lie. The [official interpretation of Regulation E](https://www.law.cornell.edu/cfr/text/12/appendix-Supplement_I_to_part_1005) says notice from a person acting on the customer’s behalf is valid, and its own example is a customer who is hospitalized. A bank may ask for appropriate documentation. It’s hard to see how that becomes “we can’t do anything.”
+
 I didn’t lie. But think about what that says about the security. If it stops a relative who tells the truth and would wave through one who doesn’t, it isn’t checking who you are. It’s checking whether you’re willing to lie.
 
 ## They re-enabled the compromised login

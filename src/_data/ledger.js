@@ -25,6 +25,7 @@ export default () => {
     after: { ...total(after), days: byDate(after) },
     poaDate: POA,
     afterPoa: total(t.sent.filter((r) => r.date > POA)),
+    october: total(before.filter((r) => r.date >= "2026-10-01")),
     returned: total(t.returned),
     receivedBack: total(t.receivedBack),
     net: sum(t.sent) - sum(t.returned) - sum(t.receivedBack),

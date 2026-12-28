@@ -17,6 +17,7 @@ description: "97 Zelle payments, a fraud report in the middle, 97 provisional cr
 <thead><tr><th scope="col">Posted</th><th scope="col" class="n">Payments</th><th scope="col">Amounts</th><th scope="col" class="n">Day total</th></tr></thead>
 <tbody>{{ rows(ledger.before.days, "−", ledger) }}
 <tr class="sub"><th scope="row" colspan="3">{{ ledger.before.count }} payments before the report</th><td class="n">−{{ ledger.before.cents | usd }}</td></tr>
+<tr class="line"><th scope="row" colspan="4">Around Oct 8: first attempt to reach Fifth Third about the fraud</th></tr>
 <tr class="line"><th scope="row" colspan="4">Oct 20, 3 p.m. Pacific: fraud reported to Fifth Third</th></tr>
 {{ rows(ledger.after.days, "−", ledger) }}
 <tr class="sub"><th scope="row" colspan="3">{{ ledger.after.count }} payments after the report</th><td class="n">−{{ ledger.after.cents | usd }}</td></tr></tbody>
