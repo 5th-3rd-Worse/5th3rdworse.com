@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://5th3rdworse.com/sitemap.xml
+Sitemap: https://www.5th3rdworse.com/sitemap.xml
